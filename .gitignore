@@ -1,0 +1,51 @@
+# Переменные окружения (ключи API)
+.env
+.env.local
+.env.*.local
+
+# Виртуальное окружение Python
+venv/
+venv_py311/
+.venv/
+env/
+
+# Кэш и базы данных проекта
+chroma_db/
+*.db
+api_rag_cache.db
+gigachat_rag_cache.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+.cache/
